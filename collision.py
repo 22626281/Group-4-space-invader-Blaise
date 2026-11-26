@@ -16,3 +16,24 @@ def check_collision(player_bullets, enemies, score):
         score += len(enemy_list) * 10
        
     return score
+
+# Creating a frame to test the collision detection function
+import pygame
+pygame.init()
+
+WIDTH = 800
+HEIGHT = 600
+screen = pygame.display.set_mode((WIDTH, HEIGHT))
+pygame.display.set_caption("Space Invaders collision detection test")
+
+running = True
+while running:
+     for event in pygame.event.get():
+            if event.type == pygame.QUIT:
+                 running = False
+
+
+                 screen.fill("Blue")
+                 pygame.display.update()
+
+pygame.quit()
